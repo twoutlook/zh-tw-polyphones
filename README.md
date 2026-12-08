@@ -1,6 +1,6 @@
 # zh-tw-polyphones — 繁體中文多音字對照表
 
-版本 Version：**2026-12-08**　·　共 127 個詞
+版本 Version：**2026-12-08**　·　共 129 個詞
 
 給中文語音合成（TTS）用的多音字詞組對照表：哪些繁體詞會被唸錯、正確該怎麼唸。
 A table of Traditional Chinese (Taiwan) words that text-to-speech reads with the wrong tone or the wrong reading, with
