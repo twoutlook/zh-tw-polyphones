@@ -1,0 +1,216 @@
+<!doctype html>
+<html lang="zh-Hant">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>繁體中文多音字對照表</title>
+<style>
+:root{--bg:#f7f6f2;--card:#fff;--ink:#1d1f23;--mute:#5d636e;--line:#dedbd2;--accent:#b85c00;--soft:#fbf1e3;--ok:#0b6b57;--ng:#a13a2c}
+@media (prefers-color-scheme:dark){:root{--bg:#15171a;--card:#1e2126;--ink:#e9e8e4;--mute:#a3a8b1;--line:#32363d;--accent:#ff9a2e;--soft:#2c2418;--ok:#5fc9ad;--ng:#ee8f80}}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.7 "Noto Sans TC","PingFang TC","Microsoft JhengHei",system-ui,sans-serif}
+main{max-width:980px;margin:0 auto;padding:36px 20px 60px}
+h1{font-size:28px;line-height:1.3;margin:0 0 8px}
+.ver{display:inline-block;background:var(--accent);color:#fff;font-weight:700;border-radius:999px;padding:3px 14px;font-size:14px;margin-right:8px}
+.sub{color:var(--mute);margin:6px 0 22px;font-size:15px}
+h2{font-size:18px;margin:30px 0 10px;padding-left:10px;border-left:4px solid var(--accent)}
+a{color:var(--accent)}
+.lead{background:var(--soft);border-radius:10px;padding:14px 16px}
+ul{margin:8px 0;padding-left:22px}
+li{margin:4px 0}
+.wrap{overflow-x:auto;background:var(--card);border:1px solid var(--line);border-radius:10px}
+table{border-collapse:collapse;width:100%;min-width:720px;font-size:15px}
+th,td{text-align:left;padding:8px 12px;border-bottom:1px solid var(--line);vertical-align:top}
+tr:last-child td{border-bottom:0}
+th{color:var(--mute);font-weight:600;font-size:13px;white-space:nowrap;position:sticky;top:0;background:var(--card)}
+td.w{font-weight:700;font-size:18px;white-space:nowrap}
+td.ok{color:var(--ok);font-weight:600}
+td.ng{color:var(--ng)}
+td.kind{white-space:nowrap;color:var(--mute);font-size:13px}
+td.src{color:var(--mute);font-size:13px;min-width:260px}
+input{width:100%;font:inherit;padding:10px 14px;border:1px solid var(--line);border-radius:10px;background:var(--card);color:var(--ink);margin:0 0 10px}
+.count{color:var(--mute);font-size:13px;margin:0 0 8px}
+.ex td:first-child{font-weight:700;white-space:nowrap}
+footer{margin-top:30px;color:var(--mute);font-size:13px;border-top:1px solid var(--line);padding-top:12px}
+</style>
+</head>
+<body>
+<main>
+  <h1>繁體中文多音字對照表</h1>
+  <p><span class="ver">版本 2026-12-08</span>共 127 個詞</p>
+  <p class="sub">AI 配音（TTS）會唸錯的繁體詞，以及正確的讀音。公開 repo：<a href="https://github.com/twoutlook/zh-tw-polyphones">https://github.com/twoutlook/zh-tw-polyphones</a></p>
+
+  <div class="lead">
+    語音模型先把中文轉成拼音再發音，用的字典幾乎都是簡體。繁體詞查不到時，多音字會退回「最常見的讀音」，就唸錯了。
+    這張表把唸錯過的詞一個一個記下來，配音前載入，模型就會照正確的拼音發音，不必改寫句子。
+  </div>
+
+  <h2>三種常見的錯</h2>
+  <div class="wrap">
+    <table class="ex">
+      <tr><th>類型</th><th>例子</th><th>被唸成</th><th>正確</th></tr>
+      <tr><td>多音字</td><td>量過（自己量過才算）</td><td class="ng">liàng guò</td><td class="ok">liáng guò，同測量的量</td></tr>
+      <tr><td>輕聲</td><td>寫著（畫面上寫著）</td><td class="ng">xiě zhù</td><td class="ok">xiě zhe，著唸輕聲</td></tr>
+      <tr><td>三聲連讀</td><td>處理器</td><td class="ng">chù lǐ qì</td><td class="ok">chú lǐ qì，兩個三聲連讀，第一個變二聲</td></tr>
+    </table>
+  </div>
+
+  <h2>對照表</h2>
+  <input id="q" type="search" placeholder="輸入字詞或拼音來篩選，例如：著、liáng、009" aria-label="篩選對照表">
+  <p class="count" id="n">顯示 127 / 127 個詞</p>
+  <div class="wrap">
+    <table id="t">
+      <thead><tr><th>詞</th><th>正確唸法</th><th>被唸成</th><th>類型</th><th>來源</th></tr></thead>
+      <tbody>
+<tr data-k="仔細 zǐ xì（ㄗˇ ㄒㄧˋ） 2026-12-07 馬克回報：https://youtu.be/rTMQTrOI56M 3:54「AI 都得仔細想過再動」"><td class="w">仔細</td><td class="ok">zǐ xì（ㄗˇ ㄒㄧˋ）</td><td class="ng">zǎi xì（ㄗㄞˇ ㄒㄧˋ）</td><td class="kind">多音字</td><td class="src">2026-12-07 馬克回報：https://youtu.be/rTMQTrOI56M 3:54「AI 都得仔細想過再動」</td></tr>
+<tr data-k="解法 jiě fǎ（ㄐㄧㄝˇ ㄈㄚˇ） 2026-12-07 馬克回報：https://youtu.be/rTMQTrOI56M 5:38「但這不是唯一的解法」。簡體字典也錯，`--scan` 抓不到這一類"><td class="w">解法</td><td class="ok">jiě fǎ（ㄐㄧㄝˇ ㄈㄚˇ）</td><td class="ng">xiè fǎ（ㄒㄧㄝˋ ㄈㄚˇ）</td><td class="kind">多音字</td><td class="src">2026-12-07 馬克回報：https://youtu.be/rTMQTrOI56M 5:38「但這不是唯一的解法」。簡體字典也錯，`--scan` 抓不到這一類</td></tr>
+<tr data-k="接著 jiē zhe（ㄐㄧㄝ ˙ㄓㄜ） 2026-11-12 馬克回報：https://youtu.be/mX_uxaD7r2M 0:24；2026-12-07 查出送進 F5 的拼音是 zhu4"><td class="w">接著</td><td class="ok">jiē zhe（ㄐㄧㄝ ˙ㄓㄜ）</td><td class="ng">jiē zhù（ㄐㄧㄝ ㄓㄨˋ）</td><td class="kind">輕聲</td><td class="src">2026-11-12 馬克回報：https://youtu.be/mX_uxaD7r2M 0:24；2026-12-07 查出送進 F5 的拼音是 zhu4</td></tr>
+<tr data-k="銀行 yín háng（ㄧㄣˊ ㄏㄤˊ） 2026-11-12 007_F-TMxOyd1dU 回讀抓到；2026-12-07 查出送進 F5 的拼音是 xing2"><td class="w">銀行</td><td class="ok">yín háng（ㄧㄣˊ ㄏㄤˊ）</td><td class="ng">yín xíng（ㄧㄣˊ ㄒㄧㄥˊ）</td><td class="kind">多音字</td><td class="src">2026-11-12 007_F-TMxOyd1dU 回讀抓到；2026-12-07 查出送進 F5 的拼音是 xing2</td></tr>
+<tr data-k="調整 tiáo zhěng（ㄊㄧㄠˊ ㄓㄥˇ） 2026-12-07 檢查指令查出（尚未有成片用到）"><td class="w">調整</td><td class="ok">tiáo zhěng（ㄊㄧㄠˊ ㄓㄥˇ）</td><td class="ng">diào zhěng（ㄉㄧㄠˋ ㄓㄥˇ）</td><td class="kind">多音字</td><td class="src">2026-12-07 檢查指令查出（尚未有成片用到）</td></tr>
+<tr data-k="認為 rèn wéi（ㄖㄣˋ ㄨㄟˊ） 2026-12-07 掃描 008_tRaFbDFBl_A 腳本查出（該片 12 句）"><td class="w">認為</td><td class="ok">rèn wéi（ㄖㄣˋ ㄨㄟˊ）</td><td class="ng">rèn wèi（ㄖㄣˋ ㄨㄟˋ）</td><td class="kind">多音字</td><td class="src">2026-12-07 掃描 008_tRaFbDFBl_A 腳本查出（該片 12 句）</td></tr>
+<tr data-k="行為 xíng wéi（ㄒㄧㄥˊ ㄨㄟˊ） 2026-12-07 掃描 008 查出"><td class="w">行為</td><td class="ok">xíng wéi（ㄒㄧㄥˊ ㄨㄟˊ）</td><td class="ng">xíng wèi（ㄒㄧㄥˊ ㄨㄟˋ）</td><td class="kind">多音字</td><td class="src">2026-12-07 掃描 008 查出</td></tr>
+<tr data-k="覺得 jué de（ㄐㄩㄝˊ ˙ㄉㄜ） 2026-12-07 掃描 008 查出"><td class="w">覺得</td><td class="ok">jué de（ㄐㄩㄝˊ ˙ㄉㄜ）</td><td class="ng">jué dé（ㄐㄩㄝˊ ㄉㄜˊ）</td><td class="kind">多音字</td><td class="src">2026-12-07 掃描 008 查出</td></tr>
+<tr data-k="參與 cān yù（ㄘㄢ ㄩˋ） 2026-12-07 掃描 008 查出"><td class="w">參與</td><td class="ok">cān yù（ㄘㄢ ㄩˋ）</td><td class="ng">cān yǔ（ㄘㄢ ㄩˇ）</td><td class="kind">多音字</td><td class="src">2026-12-07 掃描 008 查出</td></tr>
+<tr data-k="幾乎 jī hū（ㄐㄧ ㄏㄨ） 2026-12-07 掃描 008 查出"><td class="w">幾乎</td><td class="ok">jī hū（ㄐㄧ ㄏㄨ）</td><td class="ng">jǐ hū（ㄐㄧˇ ㄏㄨ）</td><td class="kind">多音字</td><td class="src">2026-12-07 掃描 008 查出</td></tr>
+<tr data-k="冠軍 guàn jūn（ㄍㄨㄢˋ ㄐㄩㄣ） 2026-12-07 掃描 008 查出"><td class="w">冠軍</td><td class="ok">guàn jūn（ㄍㄨㄢˋ ㄐㄩㄣ）</td><td class="ng">guān jūn（ㄍㄨㄢ ㄐㄩㄣ）</td><td class="kind">多音字</td><td class="src">2026-12-07 掃描 008 查出</td></tr>
+<tr data-k="長期 cháng qí（ㄔㄤˊ ㄑㄧˊ） 2026-12-07 掃描 008 查出"><td class="w">長期</td><td class="ok">cháng qí（ㄔㄤˊ ㄑㄧˊ）</td><td class="ng">zhǎng qí（ㄓㄤˇ ㄑㄧˊ）</td><td class="kind">多音字</td><td class="src">2026-12-07 掃描 008 查出</td></tr>
+<tr data-k="誤差 wù chā（ㄨˋ ㄔㄚ） 2026-12-07 掃描 008 查出"><td class="w">誤差</td><td class="ok">wù chā（ㄨˋ ㄔㄚ）</td><td class="ng">wù chà（ㄨˋ ㄔㄚˋ）</td><td class="kind">多音字</td><td class="src">2026-12-07 掃描 008 查出</td></tr>
+<tr data-k="挑戰 tiǎo zhàn（ㄊㄧㄠˇ ㄓㄢˋ） 2026-12-07 掃描 008 查出"><td class="w">挑戰</td><td class="ok">tiǎo zhàn（ㄊㄧㄠˇ ㄓㄢˋ）</td><td class="ng">tiāo zhàn（ㄊㄧㄠ ㄓㄢˋ）</td><td class="kind">多音字</td><td class="src">2026-12-07 掃描 008 查出</td></tr>
+<tr data-k="當成 dàng chéng（ㄉㄤˋ ㄔㄥˊ） 2026-12-07 掃描 008 查出"><td class="w">當成</td><td class="ok">dàng chéng（ㄉㄤˋ ㄔㄥˊ）</td><td class="ng">dāng chéng（ㄉㄤ ㄔㄥˊ）</td><td class="kind">多音字</td><td class="src">2026-12-07 掃描 008 查出</td></tr>
+<tr data-k="都得 dōu děi（ㄉㄡ ㄉㄟˇ） 2026-12-07 逐句檢查 008 查出：「AI 都得仔細想過再動」（必須的意思）"><td class="w">都得</td><td class="ok">dōu děi（ㄉㄡ ㄉㄟˇ）</td><td class="ng">dōu dé（ㄉㄡ ㄉㄜˊ）</td><td class="kind">多音字</td><td class="src">2026-12-07 逐句檢查 008 查出：「AI 都得仔細想過再動」（必須的意思）</td></tr>
+<tr data-k="都得到 dōu dé dào（ㄉㄡ ㄉㄜˊ ㄉㄠˋ） 保護列：避免上一列把「都得到」改錯"><td class="w">都得到</td><td class="ok">dōu dé dào（ㄉㄡ ㄉㄜˊ ㄉㄠˋ）</td><td class="ng">—</td><td class="kind">多音字</td><td class="src">保護列：避免上一列把「都得到」改錯</td></tr>
+<tr data-k="就得 jiù děi（ㄐㄧㄡˋ ㄉㄟˇ） 2026-12-07 逐句檢查 008 查出：「要登頂，就得非常勤奮」"><td class="w">就得</td><td class="ok">jiù děi（ㄐㄧㄡˋ ㄉㄟˇ）</td><td class="ng">jiù dé（ㄐㄧㄡˋ ㄉㄜˊ）</td><td class="kind">多音字</td><td class="src">2026-12-07 逐句檢查 008 查出：「要登頂，就得非常勤奮」</td></tr>
+<tr data-k="就得到 jiù dé dào（ㄐㄧㄡˋ ㄉㄜˊ ㄉㄠˋ） 保護列：避免上一列把「就得到」改錯"><td class="w">就得到</td><td class="ok">jiù dé dào（ㄐㄧㄡˋ ㄉㄜˊ ㄉㄠˋ）</td><td class="ng">—</td><td class="kind">多音字</td><td class="src">保護列：避免上一列把「就得到」改錯</td></tr>
+<tr data-k="得放大 děi fàng dà（ㄉㄟˇ ㄈㄤˋ ㄉㄚˋ） 2026-12-07 逐句檢查 008 查出：「規模得放大六個數量級」"><td class="w">得放大</td><td class="ok">děi fàng dà（ㄉㄟˇ ㄈㄤˋ ㄉㄚˋ）</td><td class="ng">dé fàng dà（ㄉㄜˊ ㄈㄤˋ ㄉㄚˋ）</td><td class="kind">多音字</td><td class="src">2026-12-07 逐句檢查 008 查出：「規模得放大六個數量級」</td></tr>
+<tr data-k="得付出 děi fù chū（ㄉㄟˇ ㄈㄨˋ ㄔㄨ） 2026-12-07 配音前檢查 009_9UfsMYCzwuQ：「同樣的事得付出多很多」"><td class="w">得付出</td><td class="ok">děi fù chū（ㄉㄟˇ ㄈㄨˋ ㄔㄨ）</td><td class="ng">dé fù chū</td><td class="kind">多音字</td><td class="src">2026-12-07 配音前檢查 009_9UfsMYCzwuQ：「同樣的事得付出多很多」</td></tr>
+<tr data-k="你得先 ní děi xiān（ㄋㄧˇ ㄉㄟˇ ㄒㄧㄢ） 2026-12-07 配音前檢查 009：「你得先懂工程」"><td class="w">你得先</td><td class="ok">ní děi xiān（ㄋㄧˇ ㄉㄟˇ ㄒㄧㄢ）</td><td class="ng">nǐ dé xiān</td><td class="kind">多音字</td><td class="src">2026-12-07 配音前檢查 009：「你得先懂工程」</td></tr>
+<tr data-k="倒楣 dǎo méi（ㄉㄠˇ ㄇㄟˊ） 2026-12-07 配音前檢查 009"><td class="w">倒楣</td><td class="ok">dǎo méi（ㄉㄠˇ ㄇㄟˊ）</td><td class="ng">dào méi（ㄉㄠˋ ㄇㄟˊ）</td><td class="kind">多音字</td><td class="src">2026-12-07 配音前檢查 009</td></tr>
+<tr data-k="倒數 dào shǔ（ㄉㄠˋ ㄕㄨˇ） 2026-12-07 配音前檢查 009"><td class="w">倒數</td><td class="ok">dào shǔ（ㄉㄠˋ ㄕㄨˇ）</td><td class="ng">dào shù（ㄉㄠˋ ㄕㄨˋ）</td><td class="kind">多音字</td><td class="src">2026-12-07 配音前檢查 009</td></tr>
+<tr data-k="應徵 yìng zhēng（ㄧㄥˋ ㄓㄥ） 2026-12-07 配音前檢查 009"><td class="w">應徵</td><td class="ok">yìng zhēng（ㄧㄥˋ ㄓㄥ）</td><td class="ng">yīng zhēng（ㄧㄥ ㄓㄥ）</td><td class="kind">多音字</td><td class="src">2026-12-07 配音前檢查 009</td></tr>
+<tr data-k="回應 huí yìng（ㄏㄨㄟˊ ㄧㄥˋ） 2026-12-07 配音前檢查 009"><td class="w">回應</td><td class="ok">huí yìng（ㄏㄨㄟˊ ㄧㄥˋ）</td><td class="ng">huí yīng（ㄏㄨㄟˊ ㄧㄥ）</td><td class="kind">多音字</td><td class="src">2026-12-07 配音前檢查 009</td></tr>
+<tr data-k="累積 lěi jī（ㄌㄟˇ ㄐㄧ） 2026-12-07 配音前檢查 009"><td class="w">累積</td><td class="ok">lěi jī（ㄌㄟˇ ㄐㄧ）</td><td class="ng">lèi jī（ㄌㄟˋ ㄐㄧ）</td><td class="kind">多音字</td><td class="src">2026-12-07 配音前檢查 009</td></tr>
+<tr data-k="以為 yǐ wéi（ㄧˇ ㄨㄟˊ） 2026-12-07 配音前檢查 009"><td class="w">以為</td><td class="ok">yǐ wéi（ㄧˇ ㄨㄟˊ）</td><td class="ng">yǐ wèi（ㄧˇ ㄨㄟˋ）</td><td class="kind">多音字</td><td class="src">2026-12-07 配音前檢查 009</td></tr>
+<tr data-k="相當 xiāng dāng（ㄒㄧㄤ ㄉㄤ） 2026-12-07 配音前檢查 009"><td class="w">相當</td><td class="ok">xiāng dāng（ㄒㄧㄤ ㄉㄤ）</td><td class="ng">xiāng dàng（ㄒㄧㄤ ㄉㄤˋ）</td><td class="kind">多音字</td><td class="src">2026-12-07 配音前檢查 009</td></tr>
+<tr data-k="傳記 zhuàn jì（ㄓㄨㄢˋ ㄐㄧˋ） 2026-12-07 配音前檢查 009"><td class="w">傳記</td><td class="ok">zhuàn jì（ㄓㄨㄢˋ ㄐㄧˋ）</td><td class="ng">chuán jì（ㄔㄨㄢˊ ㄐㄧˋ）</td><td class="kind">多音字</td><td class="src">2026-12-07 配音前檢查 009</td></tr>
+<tr data-k="創傷 chuāng shāng（ㄔㄨㄤ ㄕㄤ） 2026-12-07 配音前檢查 009"><td class="w">創傷</td><td class="ok">chuāng shāng（ㄔㄨㄤ ㄕㄤ）</td><td class="ng">chuàng shāng（ㄔㄨㄤˋ ㄕㄤ）</td><td class="kind">多音字</td><td class="src">2026-12-07 配音前檢查 009</td></tr>
+<tr data-k="乾脆 gān cuì（ㄍㄢ ㄘㄨㄟˋ） 2026-12-07 配音前檢查 009"><td class="w">乾脆</td><td class="ok">gān cuì（ㄍㄢ ㄘㄨㄟˋ）</td><td class="ng">qián cuì（ㄑㄧㄢˊ ㄘㄨㄟˋ）</td><td class="kind">多音字</td><td class="src">2026-12-07 配音前檢查 009</td></tr>
+<tr data-k="類似 lèi sì（ㄌㄟˋ ㄙˋ） 2026-12-07 配音前檢查 009"><td class="w">類似</td><td class="ok">lèi sì（ㄌㄟˋ ㄙˋ）</td><td class="ng">lèi shì（ㄌㄟˋ ㄕˋ）</td><td class="kind">多音字</td><td class="src">2026-12-07 配音前檢查 009</td></tr>
+<tr data-k="看似 kàn sì（ㄎㄢˋ ㄙˋ） 2026-12-07 配音前檢查 009"><td class="w">看似</td><td class="ok">kàn sì（ㄎㄢˋ ㄙˋ）</td><td class="ng">kàn shì（ㄎㄢˋ ㄕˋ）</td><td class="kind">多音字</td><td class="src">2026-12-07 配音前檢查 009</td></tr>
+<tr data-k="教書 jiāo shū（ㄐㄧㄠ ㄕㄨ） 2026-12-07 配音前檢查 009"><td class="w">教書</td><td class="ok">jiāo shū（ㄐㄧㄠ ㄕㄨ）</td><td class="ng">jiào shū（ㄐㄧㄠˋ ㄕㄨ）</td><td class="kind">多音字</td><td class="src">2026-12-07 配音前檢查 009</td></tr>
+<tr data-k="教了 jiāo le（ㄐㄧㄠ ˙ㄌㄜ） 2026-12-07 配音前檢查 009：「在課堂上教了二十六年」"><td class="w">教了</td><td class="ok">jiāo le（ㄐㄧㄠ ˙ㄌㄜ）</td><td class="ng">jiào le</td><td class="kind">多音字</td><td class="src">2026-12-07 配音前檢查 009：「在課堂上教了二十六年」</td></tr>
+<tr data-k="教過 jiāo guò（ㄐㄧㄠ ㄍㄨㄛˋ） 2026-12-07 配音前檢查 009"><td class="w">教過</td><td class="ok">jiāo guò（ㄐㄧㄠ ㄍㄨㄛˋ）</td><td class="ng">jiào guò</td><td class="kind">多音字</td><td class="src">2026-12-07 配音前檢查 009</td></tr>
+<tr data-k="教創意 jiāo chuàng yì（ㄐㄧㄠ ㄔㄨㄤˋ ㄧˋ） 2026-12-07 配音前檢查 009"><td class="w">教創意</td><td class="ok">jiāo chuàng yì（ㄐㄧㄠ ㄔㄨㄤˋ ㄧˋ）</td><td class="ng">jiào chuàng yì</td><td class="kind">多音字</td><td class="src">2026-12-07 配音前檢查 009</td></tr>
+<tr data-k="喪禮 sāng lǐ（ㄙㄤ ㄌㄧˇ） 2026-12-07 配音前檢查 009"><td class="w">喪禮</td><td class="ok">sāng lǐ（ㄙㄤ ㄌㄧˇ）</td><td class="ng">sàng lǐ（ㄙㄤˋ ㄌㄧˇ）</td><td class="kind">多音字</td><td class="src">2026-12-07 配音前檢查 009</td></tr>
+<tr data-k="干擾 gān rǎo（ㄍㄢ ㄖㄠˇ） 2026-12-07 配音前檢查 009"><td class="w">干擾</td><td class="ok">gān rǎo（ㄍㄢ ㄖㄠˇ）</td><td class="ng">gàn rǎo（ㄍㄢˋ ㄖㄠˇ）</td><td class="kind">多音字</td><td class="src">2026-12-07 配音前檢查 009</td></tr>
+<tr data-k="共處 gòng chǔ（ㄍㄨㄥˋ ㄔㄨˇ） 2026-12-07 配音前檢查 009"><td class="w">共處</td><td class="ok">gòng chǔ（ㄍㄨㄥˋ ㄔㄨˇ）</td><td class="ng">gòng chù（ㄍㄨㄥˋ ㄔㄨˋ）</td><td class="kind">多音字</td><td class="src">2026-12-07 配音前檢查 009</td></tr>
+<tr data-k="彈跳 tán tiào（ㄊㄢˊ ㄊㄧㄠˋ） 2026-12-07 配音前檢查 009"><td class="w">彈跳</td><td class="ok">tán tiào（ㄊㄢˊ ㄊㄧㄠˋ）</td><td class="ng">dàn tiào（ㄉㄢˋ ㄊㄧㄠˋ）</td><td class="kind">多音字</td><td class="src">2026-12-07 配音前檢查 009</td></tr>
+<tr data-k="彈回 tán huí（ㄊㄢˊ ㄏㄨㄟˊ） 2026-12-07 配音前檢查 009"><td class="w">彈回</td><td class="ok">tán huí（ㄊㄢˊ ㄏㄨㄟˊ）</td><td class="ng">dàn huí</td><td class="kind">多音字</td><td class="src">2026-12-07 配音前檢查 009</td></tr>
+<tr data-k="會彈 huì tán（ㄏㄨㄟˋ ㄊㄢˊ） 2026-12-07 配音前檢查 009"><td class="w">會彈</td><td class="ok">huì tán（ㄏㄨㄟˋ ㄊㄢˊ）</td><td class="ng">huì dàn</td><td class="kind">多音字</td><td class="src">2026-12-07 配音前檢查 009</td></tr>
+<tr data-k="跟著 gēn zhe（ㄍㄣ ˙ㄓㄜ） 2026-12-07 配音前檢查 009"><td class="w">跟著</td><td class="ok">gēn zhe（ㄍㄣ ˙ㄓㄜ）</td><td class="ng">gēn zhù（ㄍㄣ ㄓㄨˋ）</td><td class="kind">輕聲</td><td class="src">2026-12-07 配音前檢查 009</td></tr>
+<tr data-k="曉得 xiǎo de（ㄒㄧㄠˇ ˙ㄉㄜ） 2026-12-07 配音前檢查 009"><td class="w">曉得</td><td class="ok">xiǎo de（ㄒㄧㄠˇ ˙ㄉㄜ）</td><td class="ng">xiǎo dé</td><td class="kind">多音字</td><td class="src">2026-12-07 配音前檢查 009</td></tr>
+<tr data-k="記得 jì de（ㄐㄧˋ ˙ㄉㄜ） 2026-12-07 配音前檢查 009"><td class="w">記得</td><td class="ok">jì de（ㄐㄧˋ ˙ㄉㄜ）</td><td class="ng">jì dé</td><td class="kind">多音字</td><td class="src">2026-12-07 配音前檢查 009</td></tr>
+<tr data-k="顯得 xiǎn de（ㄒㄧㄢˇ ˙ㄉㄜ） 2026-12-07 配音前檢查 009"><td class="w">顯得</td><td class="ok">xiǎn de（ㄒㄧㄢˇ ˙ㄉㄜ）</td><td class="ng">xiǎn dé</td><td class="kind">多音字</td><td class="src">2026-12-07 配音前檢查 009</td></tr>
+<tr data-k="木頭 mù tou（ㄇㄨˋ ˙ㄊㄡ） 2026-12-07 配音前檢查 009"><td class="w">木頭</td><td class="ok">mù tou（ㄇㄨˋ ˙ㄊㄡ）</td><td class="ng">mù tóu</td><td class="kind">多音字</td><td class="src">2026-12-07 配音前檢查 009</td></tr>
+<tr data-k="節目的 jié mù de（ㄐㄧㄝˊ ㄇㄨˋ ˙ㄉㄜ） 2026-12-07 配音前檢查 009：「做節目的機會」"><td class="w">節目的</td><td class="ok">jié mù de（ㄐㄧㄝˊ ㄇㄨˋ ˙ㄉㄜ）</td><td class="ng">jié mù dì（「目的」被當成一個詞）</td><td class="kind">多音字</td><td class="src">2026-12-07 配音前檢查 009：「做節目的機會」</td></tr>
+<tr data-k="一行大字 yī háng dà zì（ㄧ ㄏㄤˊ ㄉㄚˋ ㄗˋ） 2026-12-07 配音前檢查 009"><td class="w">一行大字</td><td class="ok">yī háng dà zì（ㄧ ㄏㄤˊ ㄉㄚˋ ㄗˋ）</td><td class="ng">yī xíng dà zì</td><td class="kind">多音字</td><td class="src">2026-12-07 配音前檢查 009</td></tr>
+<tr data-k="種的種子 zhòng de zhǒng zi（ㄓㄨㄥˋ ˙ㄉㄜ ㄓㄨㄥˇ ˙ㄗ） 2026-12-07 配音前檢查 009：「今天種的種子」"><td class="w">種的種子</td><td class="ok">zhòng de zhǒng zi（ㄓㄨㄥˋ ˙ㄉㄜ ㄓㄨㄥˇ ˙ㄗ）</td><td class="ng">zhǒng de zhǒng zi</td><td class="kind">多音字</td><td class="src">2026-12-07 配音前檢查 009：「今天種的種子」</td></tr>
+<tr data-k="幫人量 bāng rén liáng（ㄅㄤ ㄖㄣˊ ㄌㄧㄤˊ） 2026-12-07 配音前檢查 009：「免費幫人量腳踏車胎壓」"><td class="w">幫人量</td><td class="ok">bāng rén liáng（ㄅㄤ ㄖㄣˊ ㄌㄧㄤˊ）</td><td class="ng">bāng rén liàng</td><td class="kind">多音字</td><td class="src">2026-12-07 配音前檢查 009：「免費幫人量腳踏車胎壓」</td></tr>
+<tr data-k="天差地遠 tiān chā dì yuǎn（ㄊㄧㄢ ㄔㄚ ㄉㄧˋ ㄩㄢˇ） 2026-12-07 配音前檢查 010_oXqDllZfe5g"><td class="w">天差地遠</td><td class="ok">tiān chā dì yuǎn（ㄊㄧㄢ ㄔㄚ ㄉㄧˋ ㄩㄢˇ）</td><td class="ng">tiān chà dì yuǎn</td><td class="kind">多音字</td><td class="src">2026-12-07 配音前檢查 010_oXqDllZfe5g</td></tr>
+<tr data-k="落差 luò chā（ㄌㄨㄛˋ ㄔㄚ） 2026-12-07 配音前檢查 010"><td class="w">落差</td><td class="ok">luò chā（ㄌㄨㄛˋ ㄔㄚ）</td><td class="ng">luò chà（ㄌㄨㄛˋ ㄔㄚˋ）</td><td class="kind">多音字</td><td class="src">2026-12-07 配音前檢查 010</td></tr>
+<tr data-k="處方 chǔ fāng（ㄔㄨˇ ㄈㄤ） 2026-12-07 配音前檢查 010"><td class="w">處方</td><td class="ok">chǔ fāng（ㄔㄨˇ ㄈㄤ）</td><td class="ng">chù fāng（ㄔㄨˋ ㄈㄤ）</td><td class="kind">多音字</td><td class="src">2026-12-07 配音前檢查 010</td></tr>
+<tr data-k="復興 fù xīng（ㄈㄨˋ ㄒㄧㄥ） 2026-12-07 配音前檢查 010"><td class="w">復興</td><td class="ok">fù xīng（ㄈㄨˋ ㄒㄧㄥ）</td><td class="ng">fù xìng（ㄈㄨˋ ㄒㄧㄥˋ）</td><td class="kind">多音字</td><td class="src">2026-12-07 配音前檢查 010</td></tr>
+<tr data-k="重組 chóng zǔ（ㄔㄨㄥˊ ㄗㄨˇ） 2026-12-07 配音前檢查 010"><td class="w">重組</td><td class="ok">chóng zǔ（ㄔㄨㄥˊ ㄗㄨˇ）</td><td class="ng">zhòng zǔ（ㄓㄨㄥˋ ㄗㄨˇ）</td><td class="kind">多音字</td><td class="src">2026-12-07 配音前檢查 010</td></tr>
+<tr data-k="適應 shì yìng（ㄕˋ ㄧㄥˋ） 2026-12-07 配音前檢查 010"><td class="w">適應</td><td class="ok">shì yìng（ㄕˋ ㄧㄥˋ）</td><td class="ng">shì yīng（ㄕˋ ㄧㄥ）</td><td class="kind">多音字</td><td class="src">2026-12-07 配音前檢查 010</td></tr>
+<tr data-k="這一行 zhè yī háng（ㄓㄜˋ ㄧ ㄏㄤˊ） 2026-12-07 配音前檢查 010：「批評的是自己這一行」（行業的意思）"><td class="w">這一行</td><td class="ok">zhè yī háng（ㄓㄜˋ ㄧ ㄏㄤˊ）</td><td class="ng">zhè yī xíng</td><td class="kind">多音字</td><td class="src">2026-12-07 配音前檢查 010：「批評的是自己這一行」（行業的意思）</td></tr>
+<tr data-k="萬行 wàn háng（ㄨㄢˋ ㄏㄤˊ） 2026-12-07 配音前檢查 010：「上千萬行形式驗證」"><td class="w">萬行</td><td class="ok">wàn háng（ㄨㄢˋ ㄏㄤˊ）</td><td class="ng">wàn xíng</td><td class="kind">多音字</td><td class="src">2026-12-07 配音前檢查 010：「上千萬行形式驗證」</td></tr>
+<tr data-k="得全世界 děi quán shì jiè（ㄉㄟˇ ㄑㄩㄢˊ ㄕˋ ㄐㄧㄝˋ） 2026-12-07 配音前檢查 010：「得全世界的實驗室一起才行」"><td class="w">得全世界</td><td class="ok">děi quán shì jiè（ㄉㄟˇ ㄑㄩㄢˊ ㄕˋ ㄐㄧㄝˋ）</td><td class="ng">dé quán shì jiè</td><td class="kind">多音字</td><td class="src">2026-12-07 配音前檢查 010：「得全世界的實驗室一起才行」</td></tr>
+<tr data-k="處理器 chú lǐ qì（ㄔㄨˇ ㄌㄧˇ ㄑㄧˋ，兩個三聲連讀，第一個變二聲） 2026-12-08 配音前檢查 ResearchByMark2027 001_gtopen：「它只能用處理器來算」。本字是 chǔ；三個字的詞程式沒有自動變調（送出 chu3 li3），所以這一列直接寫變調後的讀音，和簡體詞典「处理器」送出的 chu2 li3 qi4 一致"><td class="w">處理器</td><td class="ok">chú lǐ qì（ㄔㄨˇ ㄌㄧˇ ㄑㄧˋ，兩個三聲連讀，第一個變二聲）</td><td class="ng">chù lǐ qì</td><td class="kind">三聲連讀</td><td class="src">2026-12-08 配音前檢查 ResearchByMark2027 001_gtopen：「它只能用處理器來算」。本字是 chǔ；三個字的詞程式沒有自動變調（送出 chu3 li3），所以這一列直接寫變調後的讀音，和簡體詞典「处理器」送出的 chu2 li3 qi4 一致</td></tr>
+<tr data-k="勉強 miǎn qiǎng（ㄇㄧㄢˇ ㄑㄧㄤˇ） 2026-12-08 配音前檢查 012：「你就很勉強」"><td class="w">勉強</td><td class="ok">miǎn qiǎng（ㄇㄧㄢˇ ㄑㄧㄤˇ）</td><td class="ng">miǎn qiáng</td><td class="kind">多音字</td><td class="src">2026-12-08 配音前檢查 012：「你就很勉強」</td></tr>
+<tr data-k="划不來 huá bù lái（ㄏㄨㄚˊ ㄅㄨˋ ㄌㄞˊ） 2026-12-08 配音前檢查 012：「通常划不來」"><td class="w">划不來</td><td class="ok">huá bù lái（ㄏㄨㄚˊ ㄅㄨˋ ㄌㄞˊ）</td><td class="ng">huà bù lái</td><td class="kind">多音字</td><td class="src">2026-12-08 配音前檢查 012：「通常划不來」</td></tr>
+<tr data-k="乾淨 gān jìng（ㄍㄢ ㄐㄧㄥˋ） 2026-12-08 配音前檢查 012：「把髒出路當成乾淨的」"><td class="w">乾淨</td><td class="ok">gān jìng（ㄍㄢ ㄐㄧㄥˋ）</td><td class="ng">qián jìng</td><td class="kind">多音字</td><td class="src">2026-12-08 配音前檢查 012：「把髒出路當成乾淨的」</td></tr>
+<tr data-k="空間 kōng jiān（ㄎㄨㄥ ㄐㄧㄢ） 2026-12-08 配音前檢查 013：「翻牌後有空間」"><td class="w">空間</td><td class="ok">kōng jiān（ㄎㄨㄥ ㄐㄧㄢ）</td><td class="ng">kòng jiān</td><td class="kind">多音字</td><td class="src">2026-12-08 配音前檢查 013：「翻牌後有空間」</td></tr>
+<tr data-k="紮實 zhā shí（ㄓㄚ ㄕˊ） 2026-12-08 配音前檢查 013：「打紮實的牌」"><td class="w">紮實</td><td class="ok">zhā shí（ㄓㄚ ㄕˊ）</td><td class="ng">zā shí</td><td class="kind">多音字</td><td class="src">2026-12-08 配音前檢查 013：「打紮實的牌」</td></tr>
+<tr data-k="量過 liáng guò（ㄌㄧㄤˊ ㄍㄨㄛˋ） 2026-12-08 馬克回報：https://youtu.be/L5gnmHPrtUM 2:16「所以數字一定要自己量過才算」，量是二聲，同測量的量"><td class="w">量過</td><td class="ok">liáng guò（ㄌㄧㄤˊ ㄍㄨㄛˋ）</td><td class="ng">liàng guò（ㄌㄧㄤˋ ㄍㄨㄛˋ）</td><td class="kind">多音字</td><td class="src">2026-12-08 馬克回報：https://youtu.be/L5gnmHPrtUM 2:16「所以數字一定要自己量過才算」，量是二聲，同測量的量</td></tr>
+<tr data-k="測量 cè liáng（ㄘㄜˋ ㄌㄧㄤˊ） 2026-12-08 同上，馬克指出的同一個字；檢查發現繁體「測量」也被送成四聲"><td class="w">測量</td><td class="ok">cè liáng（ㄘㄜˋ ㄌㄧㄤˊ）</td><td class="ng">cè liàng</td><td class="kind">多音字</td><td class="src">2026-12-08 同上，馬克指出的同一個字；檢查發現繁體「測量」也被送成四聲</td></tr>
+<tr data-k="量測 liáng cè（ㄌㄧㄤˊ ㄘㄜˋ） 2026-12-08 同上，預先加入"><td class="w">量測</td><td class="ok">liáng cè（ㄌㄧㄤˊ ㄘㄜˋ）</td><td class="ng">liàng cè</td><td class="kind">多音字</td><td class="src">2026-12-08 同上，預先加入</td></tr>
+<tr data-k="量到 liáng dào（ㄌㄧㄤˊ ㄉㄠˋ） 2026-12-08 同上，預先加入（「量到的數字」）"><td class="w">量到</td><td class="ok">liáng dào（ㄌㄧㄤˊ ㄉㄠˋ）</td><td class="ng">liàng dào</td><td class="kind">多音字</td><td class="src">2026-12-08 同上，預先加入（「量到的數字」）</td></tr>
+<tr data-k="寫著 xiě zhe 2026-12-08 馬克回報：https://youtu.be/dyvhH-GqaLc 1:10「畫面上也寫著是用顯示卡算的」，著是輕聲"><td class="w">寫著</td><td class="ok">xiě zhe</td><td class="ng">xiě zhù</td><td class="kind">輕聲</td><td class="src">2026-12-08 馬克回報：https://youtu.be/dyvhH-GqaLc 1:10「畫面上也寫著是用顯示卡算的」，著是輕聲</td></tr>
+<tr data-k="看著 kàn zhe 2026-12-08 同上，一併檢查：繁體的「動詞＋著」全部被送成 zhù，預先加入"><td class="w">看著</td><td class="ok">kàn zhe</td><td class="ng">kàn zhù</td><td class="kind">輕聲</td><td class="src">2026-12-08 同上，一併檢查：繁體的「動詞＋著」全部被送成 zhù，預先加入</td></tr>
+<tr data-k="急著 jí zhe 2026-12-08 同上，一併檢查：繁體的「動詞＋著」全部被送成 zhù，預先加入"><td class="w">急著</td><td class="ok">jí zhe</td><td class="ng">jí zhù</td><td class="kind">輕聲</td><td class="src">2026-12-08 同上，一併檢查：繁體的「動詞＋著」全部被送成 zhù，預先加入</td></tr>
+<tr data-k="帶著 dài zhe 2026-12-08 同上，一併檢查：繁體的「動詞＋著」全部被送成 zhù，預先加入"><td class="w">帶著</td><td class="ok">dài zhe</td><td class="ng">dài zhù</td><td class="kind">輕聲</td><td class="src">2026-12-08 同上，一併檢查：繁體的「動詞＋著」全部被送成 zhù，預先加入</td></tr>
+<tr data-k="拿著 ná zhe 2026-12-08 同上，一併檢查：繁體的「動詞＋著」全部被送成 zhù，預先加入"><td class="w">拿著</td><td class="ok">ná zhe</td><td class="ng">ná zhù</td><td class="kind">輕聲</td><td class="src">2026-12-08 同上，一併檢查：繁體的「動詞＋著」全部被送成 zhù，預先加入</td></tr>
+<tr data-k="意味著 yì wèi zhe 2026-12-08 同上，一併檢查：繁體的「動詞＋著」全部被送成 zhù，預先加入"><td class="w">意味著</td><td class="ok">yì wèi zhe</td><td class="ng">yì wèi zhù</td><td class="kind">輕聲</td><td class="src">2026-12-08 同上，一併檢查：繁體的「動詞＋著」全部被送成 zhù，預先加入</td></tr>
+<tr data-k="代表著 dài biǎo zhe 2026-12-08 同上，一併檢查：繁體的「動詞＋著」全部被送成 zhù，預先加入"><td class="w">代表著</td><td class="ok">dài biǎo zhe</td><td class="ng">dài biǎo zhù</td><td class="kind">輕聲</td><td class="src">2026-12-08 同上，一併檢查：繁體的「動詞＋著」全部被送成 zhù，預先加入</td></tr>
+<tr data-k="有著 yǒu zhe 2026-12-08 同上，一併檢查：繁體的「動詞＋著」全部被送成 zhù，預先加入"><td class="w">有著</td><td class="ok">yǒu zhe</td><td class="ng">yǒu zhù</td><td class="kind">輕聲</td><td class="src">2026-12-08 同上，一併檢查：繁體的「動詞＋著」全部被送成 zhù，預先加入</td></tr>
+<tr data-k="等著 děng zhe 2026-12-08 同上，一併檢查：繁體的「動詞＋著」全部被送成 zhù，預先加入"><td class="w">等著</td><td class="ok">děng zhe</td><td class="ng">děng zhù</td><td class="kind">輕聲</td><td class="src">2026-12-08 同上，一併檢查：繁體的「動詞＋著」全部被送成 zhù，預先加入</td></tr>
+<tr data-k="試著 shì zhe 2026-12-08 同上，一併檢查：繁體的「動詞＋著」全部被送成 zhù，預先加入"><td class="w">試著</td><td class="ok">shì zhe</td><td class="ng">shì zhù</td><td class="kind">輕聲</td><td class="src">2026-12-08 同上，一併檢查：繁體的「動詞＋著」全部被送成 zhù，預先加入</td></tr>
+<tr data-k="忙著 máng zhe 2026-12-08 同上，一併檢查：繁體的「動詞＋著」全部被送成 zhù，預先加入"><td class="w">忙著</td><td class="ok">máng zhe</td><td class="ng">máng zhù</td><td class="kind">輕聲</td><td class="src">2026-12-08 同上，一併檢查：繁體的「動詞＋著」全部被送成 zhù，預先加入</td></tr>
+<tr data-k="隨著 suí zhe 2026-12-08 同上，一併檢查：繁體的「動詞＋著」全部被送成 zhù，預先加入"><td class="w">隨著</td><td class="ok">suí zhe</td><td class="ng">suí zhù</td><td class="kind">輕聲</td><td class="src">2026-12-08 同上，一併檢查：繁體的「動詞＋著」全部被送成 zhù，預先加入</td></tr>
+<tr data-k="靠著 kào zhe 2026-12-08 同上，一併檢查：繁體的「動詞＋著」全部被送成 zhù，預先加入"><td class="w">靠著</td><td class="ok">kào zhe</td><td class="ng">kào zhù</td><td class="kind">輕聲</td><td class="src">2026-12-08 同上，一併檢查：繁體的「動詞＋著」全部被送成 zhù，預先加入</td></tr>
+<tr data-k="對著 duì zhe 2026-12-08 同上，一併檢查：繁體的「動詞＋著」全部被送成 zhù，預先加入"><td class="w">對著</td><td class="ok">duì zhe</td><td class="ng">duì zhù</td><td class="kind">輕聲</td><td class="src">2026-12-08 同上，一併檢查：繁體的「動詞＋著」全部被送成 zhù，預先加入</td></tr>
+<tr data-k="朝著 cháo zhe 2026-12-08 同上，一併檢查：繁體的「動詞＋著」全部被送成 zhù，預先加入"><td class="w">朝著</td><td class="ok">cháo zhe</td><td class="ng">cháo zhù</td><td class="kind">輕聲</td><td class="src">2026-12-08 同上，一併檢查：繁體的「動詞＋著」全部被送成 zhù，預先加入</td></tr>
+<tr data-k="沿著 yán zhe 2026-12-08 同上，一併檢查：繁體的「動詞＋著」全部被送成 zhù，預先加入"><td class="w">沿著</td><td class="ok">yán zhe</td><td class="ng">yán zhù</td><td class="kind">輕聲</td><td class="src">2026-12-08 同上，一併檢查：繁體的「動詞＋著」全部被送成 zhù，預先加入</td></tr>
+<tr data-k="藉著 jiè zhe 2026-12-08 同上，一併檢查：繁體的「動詞＋著」全部被送成 zhù，預先加入"><td class="w">藉著</td><td class="ok">jiè zhe</td><td class="ng">jiè zhù</td><td class="kind">輕聲</td><td class="src">2026-12-08 同上，一併檢查：繁體的「動詞＋著」全部被送成 zhù，預先加入</td></tr>
+<tr data-k="存在著 cún zài zhe 2026-12-08 同上，一併檢查：繁體的「動詞＋著」全部被送成 zhù，預先加入"><td class="w">存在著</td><td class="ok">cún zài zhe</td><td class="ng">cún zài zhù</td><td class="kind">輕聲</td><td class="src">2026-12-08 同上，一併檢查：繁體的「動詞＋著」全部被送成 zhù，預先加入</td></tr>
+<tr data-k="想著 xiǎng zhe 2026-12-08 同上，一併檢查：繁體的「動詞＋著」全部被送成 zhù，預先加入"><td class="w">想著</td><td class="ok">xiǎng zhe</td><td class="ng">xiǎng zhù</td><td class="kind">輕聲</td><td class="src">2026-12-08 同上，一併檢查：繁體的「動詞＋著」全部被送成 zhù，預先加入</td></tr>
+<tr data-k="說著 shuō zhe 2026-12-08 同上，一併檢查：繁體的「動詞＋著」全部被送成 zhù，預先加入"><td class="w">說著</td><td class="ok">shuō zhe</td><td class="ng">shuō zhù</td><td class="kind">輕聲</td><td class="src">2026-12-08 同上，一併檢查：繁體的「動詞＋著」全部被送成 zhù，預先加入</td></tr>
+<tr data-k="走著 zǒu zhe 2026-12-08 同上，一併檢查：繁體的「動詞＋著」全部被送成 zhù，預先加入"><td class="w">走著</td><td class="ok">zǒu zhe</td><td class="ng">zǒu zhù</td><td class="kind">輕聲</td><td class="src">2026-12-08 同上，一併檢查：繁體的「動詞＋著」全部被送成 zhù，預先加入</td></tr>
+<tr data-k="坐著 zuò zhe 2026-12-08 同上，一併檢查：繁體的「動詞＋著」全部被送成 zhù，預先加入"><td class="w">坐著</td><td class="ok">zuò zhe</td><td class="ng">zuò zhù</td><td class="kind">輕聲</td><td class="src">2026-12-08 同上，一併檢查：繁體的「動詞＋著」全部被送成 zhù，預先加入</td></tr>
+<tr data-k="站著 zhàn zhe 2026-12-08 同上，一併檢查：繁體的「動詞＋著」全部被送成 zhù，預先加入"><td class="w">站著</td><td class="ok">zhàn zhe</td><td class="ng">zhàn zhù</td><td class="kind">輕聲</td><td class="src">2026-12-08 同上，一併檢查：繁體的「動詞＋著」全部被送成 zhù，預先加入</td></tr>
+<tr data-k="聽著 tīng zhe 2026-12-08 同上，一併檢查：繁體的「動詞＋著」全部被送成 zhù，預先加入"><td class="w">聽著</td><td class="ok">tīng zhe</td><td class="ng">tīng zhù</td><td class="kind">輕聲</td><td class="src">2026-12-08 同上，一併檢查：繁體的「動詞＋著」全部被送成 zhù，預先加入</td></tr>
+<tr data-k="放著 fàng zhe 2026-12-08 同上，一併檢查：繁體的「動詞＋著」全部被送成 zhù，預先加入"><td class="w">放著</td><td class="ok">fàng zhe</td><td class="ng">fàng zhù</td><td class="kind">輕聲</td><td class="src">2026-12-08 同上，一併檢查：繁體的「動詞＋著」全部被送成 zhù，預先加入</td></tr>
+<tr data-k="掛著 guà zhe 2026-12-08 同上，一併檢查：繁體的「動詞＋著」全部被送成 zhù，預先加入"><td class="w">掛著</td><td class="ok">guà zhe</td><td class="ng">guà zhù</td><td class="kind">輕聲</td><td class="src">2026-12-08 同上，一併檢查：繁體的「動詞＋著」全部被送成 zhù，預先加入</td></tr>
+<tr data-k="開著 kāi zhe 2026-12-08 同上，一併檢查：繁體的「動詞＋著」全部被送成 zhù，預先加入"><td class="w">開著</td><td class="ok">kāi zhe</td><td class="ng">kāi zhù</td><td class="kind">輕聲</td><td class="src">2026-12-08 同上，一併檢查：繁體的「動詞＋著」全部被送成 zhù，預先加入</td></tr>
+<tr data-k="關著 guān zhe 2026-12-08 同上，一併檢查：繁體的「動詞＋著」全部被送成 zhù，預先加入"><td class="w">關著</td><td class="ok">guān zhe</td><td class="ng">guān zhù</td><td class="kind">輕聲</td><td class="src">2026-12-08 同上，一併檢查：繁體的「動詞＋著」全部被送成 zhù，預先加入</td></tr>
+<tr data-k="活著 huó zhe 2026-12-08 同上，一併檢查：繁體的「動詞＋著」全部被送成 zhù，預先加入"><td class="w">活著</td><td class="ok">huó zhe</td><td class="ng">huó zhù</td><td class="kind">輕聲</td><td class="src">2026-12-08 同上，一併檢查：繁體的「動詞＋著」全部被送成 zhù，預先加入</td></tr>
+<tr data-k="留著 liú zhe 2026-12-08 同上，一併檢查：繁體的「動詞＋著」全部被送成 zhù，預先加入"><td class="w">留著</td><td class="ok">liú zhe</td><td class="ng">liú zhù</td><td class="kind">輕聲</td><td class="src">2026-12-08 同上，一併檢查：繁體的「動詞＋著」全部被送成 zhù，預先加入</td></tr>
+<tr data-k="背著 bèi zhe 2026-12-08 同上，一併檢查：繁體的「動詞＋著」全部被送成 zhù，預先加入"><td class="w">背著</td><td class="ok">bèi zhe</td><td class="ng">bèi zhù</td><td class="kind">輕聲</td><td class="src">2026-12-08 同上，一併檢查：繁體的「動詞＋著」全部被送成 zhù，預先加入</td></tr>
+<tr data-k="抱著 bào zhe 2026-12-08 同上，一併檢查：繁體的「動詞＋著」全部被送成 zhù，預先加入"><td class="w">抱著</td><td class="ok">bào zhe</td><td class="ng">bào zhù</td><td class="kind">輕聲</td><td class="src">2026-12-08 同上，一併檢查：繁體的「動詞＋著」全部被送成 zhù，預先加入</td></tr>
+<tr data-k="守著 shǒu zhe 2026-12-08 同上，一併檢查：繁體的「動詞＋著」全部被送成 zhù，預先加入"><td class="w">守著</td><td class="ok">shǒu zhe</td><td class="ng">shǒu zhù</td><td class="kind">輕聲</td><td class="src">2026-12-08 同上，一併檢查：繁體的「動詞＋著」全部被送成 zhù，預先加入</td></tr>
+<tr data-k="盯著 dīng zhe 2026-12-08 同上，一併檢查：繁體的「動詞＋著」全部被送成 zhù，預先加入"><td class="w">盯著</td><td class="ok">dīng zhe</td><td class="ng">dīng zhù</td><td class="kind">輕聲</td><td class="src">2026-12-08 同上，一併檢查：繁體的「動詞＋著」全部被送成 zhù，預先加入</td></tr>
+<tr data-k="追著 zhuī zhe 2026-12-08 同上，一併檢查：繁體的「動詞＋著」全部被送成 zhù，預先加入"><td class="w">追著</td><td class="ok">zhuī zhe</td><td class="ng">zhuī zhù</td><td class="kind">輕聲</td><td class="src">2026-12-08 同上，一併檢查：繁體的「動詞＋著」全部被送成 zhù，預先加入</td></tr>
+<tr data-k="指著 zhǐ zhe 2026-12-08 同上，一併檢查：繁體的「動詞＋著」全部被送成 zhù，預先加入"><td class="w">指著</td><td class="ok">zhǐ zhe</td><td class="ng">zhǐ zhù</td><td class="kind">輕聲</td><td class="src">2026-12-08 同上，一併檢查：繁體的「動詞＋著」全部被送成 zhù，預先加入</td></tr>
+<tr data-k="笑著 xiào zhe 2026-12-08 同上，一併檢查：繁體的「動詞＋著」全部被送成 zhù，預先加入"><td class="w">笑著</td><td class="ok">xiào zhe</td><td class="ng">xiào zhù</td><td class="kind">輕聲</td><td class="src">2026-12-08 同上，一併檢查：繁體的「動詞＋著」全部被送成 zhù，預先加入</td></tr>
+<tr data-k="哭著 kū zhe 2026-12-08 同上，一併檢查：繁體的「動詞＋著」全部被送成 zhù，預先加入"><td class="w">哭著</td><td class="ok">kū zhe</td><td class="ng">kū zhù</td><td class="kind">輕聲</td><td class="src">2026-12-08 同上，一併檢查：繁體的「動詞＋著」全部被送成 zhù，預先加入</td></tr>
+<tr data-k="藏著 cáng zhe 2026-12-08 同上，一併檢查：繁體的「動詞＋著」全部被送成 zhù，預先加入"><td class="w">藏著</td><td class="ok">cáng zhe</td><td class="ng">cáng zhù</td><td class="kind">輕聲</td><td class="src">2026-12-08 同上，一併檢查：繁體的「動詞＋著」全部被送成 zhù，預先加入</td></tr>
+<tr data-k="顯示著 xiǎn shì zhe 2026-12-08 同上，一併檢查：繁體的「動詞＋著」全部被送成 zhù，預先加入"><td class="w">顯示著</td><td class="ok">xiǎn shì zhe</td><td class="ng">xiǎn shì zhù</td><td class="kind">輕聲</td><td class="src">2026-12-08 同上，一併檢查：繁體的「動詞＋著」全部被送成 zhù，預先加入</td></tr>
+<tr data-k="標著 biāo zhe 2026-12-08 同上，一併檢查：繁體的「動詞＋著」全部被送成 zhù，預先加入"><td class="w">標著</td><td class="ok">biāo zhe</td><td class="ng">biāo zhù</td><td class="kind">輕聲</td><td class="src">2026-12-08 同上，一併檢查：繁體的「動詞＋著」全部被送成 zhù，預先加入</td></tr>
+<tr data-k="記著 jì zhe 2026-12-08 同上，一併檢查：繁體的「動詞＋著」全部被送成 zhù，預先加入"><td class="w">記著</td><td class="ok">jì zhe</td><td class="ng">jì zhù</td><td class="kind">輕聲</td><td class="src">2026-12-08 同上，一併檢查：繁體的「動詞＋著」全部被送成 zhù，預先加入</td></tr>
+<tr data-k="連著 lián zhe 2026-12-08 同上，一併檢查：繁體的「動詞＋著」全部被送成 zhù，預先加入"><td class="w">連著</td><td class="ok">lián zhe</td><td class="ng">lián zhù</td><td class="kind">輕聲</td><td class="src">2026-12-08 同上，一併檢查：繁體的「動詞＋著」全部被送成 zhù，預先加入</td></tr>
+<tr data-k="圍著 wéi zhe 2026-12-08 同上，一併檢查：繁體的「動詞＋著」全部被送成 zhù，預先加入"><td class="w">圍著</td><td class="ok">wéi zhe</td><td class="ng">wéi zhù</td><td class="kind">輕聲</td><td class="src">2026-12-08 同上，一併檢查：繁體的「動詞＋著」全部被送成 zhù，預先加入</td></tr>
+<tr data-k="順著 shùn zhe 2026-12-08 同上，一併檢查：繁體的「動詞＋著」全部被送成 zhù，預先加入"><td class="w">順著</td><td class="ok">shùn zhe</td><td class="ng">shùn zhù</td><td class="kind">輕聲</td><td class="src">2026-12-08 同上，一併檢查：繁體的「動詞＋著」全部被送成 zhù，預先加入</td></tr>
+<tr data-k="憑著 píng zhe 2026-12-08 同上，一併檢查：繁體的「動詞＋著」全部被送成 zhù，預先加入"><td class="w">憑著</td><td class="ok">píng zhe</td><td class="ng">píng zhù</td><td class="kind">輕聲</td><td class="src">2026-12-08 同上，一併檢查：繁體的「動詞＋著」全部被送成 zhù，預先加入</td></tr>
+<tr data-k="本著 běn zhe 2026-12-08 同上，一併檢查：繁體的「動詞＋著」全部被送成 zhù，預先加入"><td class="w">本著</td><td class="ok">běn zhe</td><td class="ng">běn zhù</td><td class="kind">輕聲</td><td class="src">2026-12-08 同上，一併檢查：繁體的「動詞＋著」全部被送成 zhù，預先加入</td></tr>
+<tr data-k="伴隨著 bàn suí zhe 2026-12-08 同上，一併檢查：繁體的「動詞＋著」全部被送成 zhù，預先加入"><td class="w">伴隨著</td><td class="ok">bàn suí zhe</td><td class="ng">bàn suí zhù</td><td class="kind">輕聲</td><td class="src">2026-12-08 同上，一併檢查：繁體的「動詞＋著」全部被送成 zhù，預先加入</td></tr>
+<tr data-k="睡著 shuì zháo 2026-12-08 同上，一併檢查，預先加入"><td class="w">睡著</td><td class="ok">shuì zháo</td><td class="ng">著被送成 zhù</td><td class="kind">多音字</td><td class="src">2026-12-08 同上，一併檢查，預先加入</td></tr>
+<tr data-k="著急 zháo jí 2026-12-08 同上，一併檢查，預先加入"><td class="w">著急</td><td class="ok">zháo jí</td><td class="ng">著被送成 zhù</td><td class="kind">多音字</td><td class="src">2026-12-08 同上，一併檢查，預先加入</td></tr>
+<tr data-k="著手 zhuó shǒu 2026-12-08 同上，一併檢查，預先加入"><td class="w">著手</td><td class="ok">zhuó shǒu</td><td class="ng">著被送成 zhù</td><td class="kind">多音字</td><td class="src">2026-12-08 同上，一併檢查，預先加入</td></tr>
+<tr data-k="著重 zhuó zhòng 2026-12-08 同上，一併檢查，預先加入"><td class="w">著重</td><td class="ok">zhuó zhòng</td><td class="ng">著被送成 zhù</td><td class="kind">多音字</td><td class="src">2026-12-08 同上，一併檢查，預先加入</td></tr>
+<tr data-k="沉著 chén zhuó 2026-12-08 同上，一併檢查，預先加入"><td class="w">沉著</td><td class="ok">chén zhuó</td><td class="ng">著被送成 zhù</td><td class="kind">多音字</td><td class="src">2026-12-08 同上，一併檢查，預先加入</td></tr>
+<tr data-k="執著 zhí zhuó 2026-12-08 同上，一併檢查，預先加入"><td class="w">執著</td><td class="ok">zhí zhuó</td><td class="ng">著被送成 zhù</td><td class="kind">多音字</td><td class="src">2026-12-08 同上，一併檢查，預先加入</td></tr>
+<tr data-k="附著 fù zhuó 2026-12-08 同上，一併檢查，預先加入"><td class="w">附著</td><td class="ok">fù zhuó</td><td class="ng">著被送成 zhù</td><td class="kind">多音字</td><td class="src">2026-12-08 同上，一併檢查，預先加入</td></tr>
+      </tbody>
+    </table>
+  </div>
+
+  <h2>怎麼讀這張表</h2>
+  <ul>
+    <li>「正確唸法」是實際送給語音模型的拼音：帶聲調符號，輕聲不加符號（zhe）。</li>
+    <li>「被唸成」大多是程式查出來「送進模型的拼音」，不是人耳聽到的；來源寫「回報」的列才是實際聽到的。</li>
+    <li>同一個詞有兩種讀法、要看上下文的（例：穿著），表裡沒有收。</li>
+    <li>版本用日期；每次表有變動就換一個日期，變動內容記在 repo 的 CHANGELOG。</li>
+  </ul>
+
+  <footer>版本 2026-12-08　·　資料來源：<a href="https://github.com/twoutlook/zh-tw-polyphones/blob/main/polyphones.md">polyphones.md</a>　·　授權 MIT</footer>
+</main>
+<script>
+const q = document.getElementById("q"), rows = [...document.querySelectorAll("#t tbody tr")], n = document.getElementById("n");
+q.addEventListener("input", () => {
+  const s = q.value.trim().toLowerCase();
+  let shown = 0;
+  for (const r of rows) { const hit = !s || r.dataset.k.toLowerCase().includes(s); r.style.display = hit ? "" : "none"; shown += hit; }
+  n.textContent = `顯示 ${shown} / ${rows.length} 個詞`;
+});
+</script>
+</body>
+</html>
